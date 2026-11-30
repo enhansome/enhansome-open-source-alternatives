@@ -152,187 +152,187 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Character.ai](https://character.ai)
 
-* [SillyTavern](https://github.com/SillyTavern/SillyTavern) ⭐ 36,211 | 🐛 562 | 🌐 JavaScript | 📅 2026-11-22 - Needs a local model or an LLM API.
+* [SillyTavern](https://github.com/SillyTavern/SillyTavern) ⭐ 36,250 | 🐛 566 | 🌐 JavaScript | 📅 2026-11-22 - Needs a local model or an LLM API.
 
 ### [ChatGPT](https://chatgpt.com) / [Claude](https://claude.ai)
 
-* [Ollama](https://github.com/ollama/ollama) ⭐ 188,491 | 🐛 4,839 | 🌐 Go | 📅 2026-11-29 - Run open models locally. Local models are below frontier quality and need a good GPU.
-* [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,793 | 🐛 283 | 🌐 Svelte | 📅 2026-11-27 - Chat interface for Ollama and OpenAI-compatible APIs.
+* [Ollama](https://github.com/ollama/ollama) ⭐ 188,624 | 🐛 4,867 | 🌐 Go | 📅 2026-11-29 - Run open models locally. Local models are below frontier quality and need a good GPU.
+* [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,883 | 🐛 328 | 🌐 Svelte | 📅 2026-11-30 - Chat interface for Ollama and OpenAI-compatible APIs.
 
 ### [Gamma](https://gamma.app)
 
-* [Presenton](https://github.com/presenton/presenton) ⭐ 12,083 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-23
+* [Presenton](https://github.com/presenton/presenton) ⭐ 12,095 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-23
 
 ### [GitHub Copilot](https://github.com/features/copilot) / [Cursor](https://cursor.com)
 
-* [Continue](https://github.com/continuedev/continue) ⭐ 36,590 | 🐛 857 | 🌐 TypeScript | 📅 2026-11-28
-* [Tabby](https://github.com/TabbyML/tabby) ⭐ 33,947 | 🐛 350 | 🌐 Rust | 📅 2026-06-30 - Self-hosted; needs a GPU for good performance.
+* [Continue](https://github.com/continuedev/continue) ⭐ 36,592 | 🐛 858 | 🌐 TypeScript | 📅 2026-11-29
+* [Tabby](https://github.com/TabbyML/tabby) ⭐ 33,945 | 🐛 350 | 🌐 Rust | 📅 2026-06-30 - Self-hosted; needs a GPU for good performance.
 
 ### [Lovable](https://lovable.dev) / [Bolt](https://bolt.new) / [v0](https://v0.dev)
 
-* [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,153 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-21
+* [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,163 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-21
 
 ### [NotebookLM](https://notebooklm.google)
 
-* [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) ⭐ 68,753 | 🐛 364 | 🌐 JavaScript | 📅 2026-11-24
-* [Open Notebook](https://github.com/lfnovo/open-notebook) ⭐ 42,326 | 🐛 134 | 🌐 TypeScript | 📅 2026-11-29
+* [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) ⭐ 68,787 | 🐛 374 | 🌐 JavaScript | 📅 2026-11-24
+* [Open Notebook](https://github.com/lfnovo/open-notebook) ⭐ 42,354 | 🐛 137 | 🌐 TypeScript | 📅 2026-11-29
 
 ### [Perplexity](https://perplexity.ai)
 
-* [Vane](https://github.com/ItzCrazyKns/Vane) ⭐ 38,352 | 🐛 391 | 🌐 TypeScript | 📅 2026-09-01 - Formerly Perplexica. Pair it with [SearXNG](https://github.com/searxng/searxng) ⭐ 40,000 | 🐛 213 | 🌐 Python | 📅 2026-11-29 for search.
+* [Vane](https://github.com/ItzCrazyKns/Vane) ⭐ 38,364 | 🐛 391 | 🌐 TypeScript | 📅 2026-09-01 - Formerly Perplexica. Pair it with [SearXNG](https://github.com/searxng/searxng) ⭐ 40,043 | 🐛 213 | 🌐 Python | 📅 2026-11-30 for search.
 
 ## Audio and Voice
 
 ### [ElevenLabs](https://elevenlabs.io)
 
-* [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) ⭐ 39,373 | 🐛 593 | 🌐 Python | 📅 2026-08-04 - Voice changer. Needs a GPU.
-* [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) ⭐ 19,887 | 🐛 9 | 🌐 Python | 📅 2026-11-29 - Video dubbing and translation.
-* [F5-TTS](https://github.com/SWivid/F5-TTS) ⭐ 15,682 | 🐛 71 | 🌐 Python | 📅 2026-11-26 - Needs a GPU.
-* [Applio](https://github.com/IAHispano/Applio) ⭐ 4,094 | 🐛 29 | 🌐 Python | 📅 2026-11-29 - Voice changer. Needs a GPU.
-* [XTTS](https://github.com/idiap/coqui-ai-TTS) ⭐ 2,356 | 🐛 23 | 🌐 Python | 📅 2026-11-28 - Text to speech and voice cloning. Needs a GPU.
+* [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) ⭐ 39,401 | 🐛 593 | 🌐 Python | 📅 2026-08-04 - Voice changer. Needs a GPU.
+* [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) ⭐ 19,905 | 🐛 11 | 🌐 Python | 📅 2026-11-30 - Video dubbing and translation.
+* [F5-TTS](https://github.com/SWivid/F5-TTS) ⭐ 15,700 | 🐛 71 | 🌐 Python | 📅 2026-11-26 - Needs a GPU.
+* [Applio](https://github.com/IAHispano/Applio) ⭐ 4,098 | 🐛 29 | 🌐 Python | 📅 2026-11-30 - Voice changer. Needs a GPU.
+* [XTTS](https://github.com/idiap/coqui-ai-TTS) ⭐ 2,356 | 🐛 24 | 🌐 Python | 📅 2026-11-30 - Text to speech and voice cloning. Needs a GPU.
 
 ### [Lalal.ai](https://lalal.ai)
 
-* [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) ⭐ 27,446 | 🐛 1,591 | 🌐 Python | 📅 2026-10-06
+* [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) ⭐ 27,464 | 🐛 1,591 | 🌐 Python | 📅 2026-10-06
 
 ### [Otter.ai](https://otter.ai)
 
-* [Meetily](https://github.com/Zackriya-Solutions/meetily) ⭐ 33,128 | 🐛 426 | 🌐 Rust | 📅 2026-11-14
-* [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ⭐ 27,109 | 🐛 32 | 🌐 Python | 📅 2026-11-25
-* [WhisperX](https://github.com/m-bain/whisperX) ⭐ 26,207 | 🐛 232 | 🌐 Python | 📅 2026-11-21 - Adds speaker diarization.
-* [Buzz](https://github.com/chidiwilliams/buzz) ⭐ 23,180 | 🐛 18 | 🌐 Python | 📅 2026-11-29
-* [Vibe](https://github.com/thewh1teagle/vibe) ⭐ 8,271 | 🐛 197 | 🌐 TypeScript | 📅 2026-11-21
-* [YazSes](https://github.com/MSKazemi/yazses) ⭐ 40 | 🐛 225 | 🌐 Python | 📅 2026-11-28
+* [Meetily](https://github.com/Zackriya-Solutions/meetily) ⭐ 33,155 | 🐛 428 | 🌐 Rust | 📅 2026-11-14
+* [faster-whisper](https://github.com/SYSTRAN/faster-whisper) ⭐ 27,127 | 🐛 33 | 🌐 Python | 📅 2026-11-25
+* [WhisperX](https://github.com/m-bain/whisperX) ⭐ 26,299 | 🐛 232 | 🌐 Python | 📅 2026-11-21 - Adds speaker diarization.
+* [Buzz](https://github.com/chidiwilliams/buzz) ⭐ 23,199 | 🐛 18 | 🌐 Python | 📅 2026-11-29
+* [Vibe](https://github.com/thewh1teagle/vibe) ⭐ 8,285 | 🐛 201 | 🌐 TypeScript | 📅 2026-11-21
+* [YazSes](https://github.com/MSKazemi/yazses) ⭐ 41 | 🐛 225 | 🌐 Python | 📅 2026-11-28
 
 ### [Speechify](https://speechify.com)
 
-* [Kokoro](https://github.com/hexgrad/kokoro) ⭐ 10,457 | 🐛 229 | 🌐 JavaScript | 📅 2025-08-06
+* [Kokoro](https://github.com/hexgrad/kokoro) ⭐ 10,485 | 🐛 229 | 🌐 JavaScript | 📅 2025-08-06
 
 ### [Suno](https://suno.com)
 
-* [YuE](https://github.com/multimodal-art-projection/YuE) ⭐ 13,792 | 🐛 48 | 🌐 Python | 📅 2026-11-01 - Needs a GPU. Quality is well below Suno.
-* [ACE-Step](https://github.com/ace-step/ACE-Step) ⭐ 5,127 | 🐛 156 | 🌐 Python | 📅 2026-02-15 - Needs a GPU. Quality is well below Suno.
+* [YuE](https://github.com/multimodal-art-projection/YuE) ⭐ 13,819 | 🐛 50 | 🌐 Python | 📅 2026-11-01 - Needs a GPU. Quality is well below Suno.
+* [ACE-Step](https://github.com/ace-step/ACE-Step) ⭐ 5,134 | 🐛 157 | 🌐 Python | 📅 2026-02-15 - Needs a GPU. Quality is well below Suno.
 
 ### [Wispr Flow](https://wisprflow.ai)
 
-* [OpenWhispr](https://github.com/OpenWhispr/openwhispr) ⭐ 12,399 | 🐛 522 | 🌐 JavaScript | 📅 2026-11-27
-* [VoiceInk](https://github.com/Beingpax/VoiceInk) ⭐ 7,243 | 🐛 175 | 🌐 Swift | 📅 2026-11-29
-* [FreeFlow](https://github.com/zachlatta/freeflow) ⭐ 3,165 | 🐛 72 | 🌐 Swift | 📅 2026-11-23
-* [VoiceTypr](https://github.com/ideaplexa/voicetypr) ⭐ 748 | 🐛 21 | 🌐 Rust | 📅 2026-11-29
-* [Yap](https://github.com/FrigadeHQ/yap) ⭐ 483 | 🐛 11 | 🌐 Swift | 📅 2026-11-19
+* [OpenWhispr](https://github.com/OpenWhispr/openwhispr) ⭐ 12,448 | 🐛 521 | 🌐 JavaScript | 📅 2026-11-30
+* [VoiceInk](https://github.com/Beingpax/VoiceInk) ⭐ 7,251 | 🐛 175 | 🌐 Swift | 📅 2026-11-30
+* [FreeFlow](https://github.com/zachlatta/freeflow) ⭐ 3,168 | 🐛 72 | 🌐 Swift | 📅 2026-11-23
+* [VoiceTypr](https://github.com/ideaplexa/voicetypr) ⭐ 748 | 🐛 13 | 🌐 Rust | 📅 2026-11-30
+* [Yap](https://github.com/FrigadeHQ/yap) ⭐ 484 | 🐛 11 | 🌐 Swift | 📅 2026-11-19
 
 ## Design and Photo
 
 ### [Adobe Illustrator](https://www.adobe.com/products/illustrator.html)
 
-* [VectorCraft](https://github.com/storytold/vectorcraft) ⭐ 12,195 | 🐛 1,366 | 🌐 Rust | 📅 2026-11-29 - Early alpha.
+* [VectorCraft](https://github.com/storytold/vectorcraft) ⭐ 12,219 | 🐛 1,461 | 🌐 Rust | 📅 2026-11-30 - Early alpha.
 * [Inkscape](https://gitlab.com/inkscape/inkscape)
 
 ### [Adobe InDesign](https://www.adobe.com/products/indesign.html)
 
-* [DesignCraft](https://github.com/storytold/designcraft) ⭐ 5,439 | 🐛 1,371 | 🌐 Rust | 📅 2026-11-29 - Early alpha.
-* [Scribus](https://github.com/scribusproject/scribus) ⭐ 659 | 🐛 65 | 🌐 C++ | 📅 2026-11-29
+* [DesignCraft](https://github.com/storytold/designcraft) ⭐ 5,447 | 🐛 1,402 | 🌐 Rust | 📅 2026-11-30 - Early alpha.
+* [Scribus](https://github.com/scribusproject/scribus) ⭐ 661 | 🐛 65 | 🌐 C++ | 📅 2026-11-29
 
 ### [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html)
 
-* [LightCraft](https://github.com/storytold/lightcraft) ⭐ 16,555 | 🐛 1,958 | 🌐 Rust | 📅 2026-11-29 - Early alpha.
-* [darktable](https://github.com/darktable-org/darktable) ⭐ 13,527 | 🐛 637 | 🌐 C | 📅 2026-11-29
-* [RawTherapee](https://github.com/RawTherapee/RawTherapee) ⭐ 4,316 | 🐛 1,060 | 🌐 C++ | 📅 2026-11-29
-* [LightTable](https://github.com/reville/lighttable-digital-darkroom) ⭐ 41 | 🐛 2 | 🌐 Python | 📅 2026-11-02
+* [LightCraft](https://github.com/storytold/lightcraft) ⭐ 16,591 | 🐛 1,963 | 🌐 Rust | 📅 2026-11-30 - Early alpha.
+* [darktable](https://github.com/darktable-org/darktable) ⭐ 13,536 | 🐛 637 | 🌐 C | 📅 2026-11-30
+* [RawTherapee](https://github.com/RawTherapee/RawTherapee) ⭐ 4,319 | 🐛 1,061 | 🌐 C++ | 📅 2026-11-29
+* [LightTable](https://github.com/reville/lighttable-digital-darkroom) ⭐ 42 | 🐛 2 | 🌐 Python | 📅 2026-11-02
 
 ### [Adobe Photoshop](https://www.adobe.com/products/photoshop.html)
 
-* [PhotoCraft](https://github.com/storytold/photocraft) ⭐ 82,097 | 🐛 6,340 | 🌐 Rust | 📅 2026-11-29 - Early alpha. Opens and saves PSD files.
-* [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) ⭐ 10,964 | 🐛 141 | 🌐 Python | 📅 2026-11-29 - Generative fill for Krita. Needs a GPU.
+* [PhotoCraft](https://github.com/storytold/photocraft) ⭐ 82,302 | 🐛 6,521 | 🌐 Rust | 📅 2026-11-30 - Early alpha. Opens and saves PSD files.
+* [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) ⭐ 10,973 | 🐛 141 | 🌐 Python | 📅 2026-11-29 - Generative fill for Krita. Needs a GPU.
 * [GIMP](https://gitlab.gnome.org/GNOME/gimp)
 * [Krita](https://invent.kde.org/graphics/krita)
 
 ### [Canva](https://canva.com)
 
-* [Penpot](https://github.com/penpot/penpot) ⭐ 62,891 | 🐛 938 | 🌐 Clojure | 📅 2026-11-29 - Partial replacement.
+* [Penpot](https://github.com/penpot/penpot) ⭐ 62,954 | 🐛 938 | 🌐 Clojure | 📅 2026-11-30 - Partial replacement.
 
 ### [Figma](https://figma.com)
 
-* [Penpot](https://github.com/penpot/penpot) ⭐ 62,891 | 🐛 938 | 🌐 Clojure | 📅 2026-11-29
+* [Penpot](https://github.com/penpot/penpot) ⭐ 62,954 | 🐛 938 | 🌐 Clojure | 📅 2026-11-30
 
 ### [Meshy](https://meshy.ai)
 
-* [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) ⭐ 15,605 | 🐛 255 | 🌐 Python | 📅 2025-10-28 - Text or image to 3D. Needs a GPU.
-* [TRELLIS](https://github.com/microsoft/TRELLIS) ⭐ 14,426 | 🐛 265 | 🌐 Python | 📅 2026-10-27 - Text or image to 3D. Needs a GPU.
+* [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) ⭐ 15,620 | 🐛 255 | 🌐 Python | 📅 2025-10-28 - Text or image to 3D. Needs a GPU.
+* [TRELLIS](https://github.com/microsoft/TRELLIS) ⭐ 14,431 | 🐛 265 | 🌐 Python | 📅 2026-10-27 - Text or image to 3D. Needs a GPU.
 
 ### [Midjourney](https://midjourney.com) / [DALL·E](https://openai.com/dall-e)
 
-* [ComfyUI](https://github.com/Comfy-Org/ComfyUI) ⭐ 149,177 | 🐛 5,667 | 🌐 Python | 📅 2026-11-29 - Runs Flux, SDXL and other image models. Needs a GPU.
-* [ArtCraft](https://github.com/storytold/artcraft) ⭐ 42,665 | 🐛 822 | 🌐 Rust | 📅 2026-11-28 - Hosted generation uses paid credits.
+* [ComfyUI](https://github.com/Comfy-Org/ComfyUI) ⭐ 149,349 | 🐛 5,685 | 🌐 Python | 📅 2026-11-30 - Runs Flux, SDXL and other image models. Needs a GPU.
+* [ArtCraft](https://github.com/storytold/artcraft) ⭐ 42,758 | 🐛 832 | 🌐 Rust | 📅 2026-11-30 - Hosted generation uses paid credits.
 
 ### [Remove.bg](https://remove.bg)
 
-* [rembg](https://github.com/danielgatis/rembg) ⭐ 25,765 | 🐛 0 | 🌐 Python | 📅 2026-11-24
+* [rembg](https://github.com/danielgatis/rembg) ⭐ 25,832 | 🐛 0 | 🌐 Python | 📅 2026-11-24
 
 ### [Topaz Photo AI](https://topazlabs.com)
 
-* [Upscayl](https://github.com/upscayl/upscayl) ⭐ 53,399 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-28
+* [Upscayl](https://github.com/upscayl/upscayl) ⭐ 53,456 | 🐛 58 | 🌐 TypeScript | 📅 2026-11-30
 
 ## Video
 
 ### [Adobe After Effects](https://www.adobe.com/products/aftereffects.html)
 
-* [EffectCraft](https://github.com/storytold/effectcraft) ⭐ 9,353 | 🐛 1,404 | 🌐 Rust | 📅 2026-11-29 - Early alpha.
-* [Natron](https://github.com/NatronGitHub/Natron) ⭐ 5,786 | 🐛 282 | 🌐 C++ | 📅 2026-11-29
+* [EffectCraft](https://github.com/storytold/effectcraft) ⭐ 9,413 | 🐛 1,431 | 🌐 Rust | 📅 2026-11-30 - Early alpha.
+* [Natron](https://github.com/NatronGitHub/Natron) ⭐ 5,787 | 🐛 260 | 🌐 C++ | 📅 2026-11-30
 
 ### [Adobe Premiere Pro](https://www.adobe.com/products/premiere.html)
 
-* [FilmCraft](https://github.com/storytold/filmcraft) ⭐ 19,216 | 🐛 2,485 | 🌐 Rust | 📅 2026-11-29 - Early alpha. Can't open .prproj files.
-* [Shotcut](https://github.com/mltframework/shotcut) ⭐ 15,827 | 🐛 46 | 🌐 C++ | 📅 2026-11-26
+* [FilmCraft](https://github.com/storytold/filmcraft) ⭐ 19,288 | 🐛 2,496 | 🌐 Rust | 📅 2026-11-30 - Early alpha. Can't open .prproj files.
+* [Shotcut](https://github.com/mltframework/shotcut) ⭐ 15,842 | 🐛 45 | 🌐 C++ | 📅 2026-11-30
 * [Kdenlive](https://invent.kde.org/multimedia/kdenlive)
 
 ### [Descript](https://descript.com)
 
-* [auto-editor](https://github.com/WyattBlue/auto-editor) ⭐ 6,214 | 🐛 2 | 🌐 Nim | 📅 2026-11-28 - Removes silences automatically.
+* [auto-editor](https://github.com/WyattBlue/auto-editor) ⭐ 6,237 | 🐛 0 | 🌐 Nim | 📅 2026-11-29 - Removes silences automatically.
 
 ### [HeyGen](https://heygen.com) / [D-ID](https://d-id.com)
 
-* [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) ⭐ 19,611 | 🐛 293 | 🌐 Python | 📅 2026-06-01 - Needs a GPU.
-* [MuseTalk](https://github.com/TMElyralab/MuseTalk) ⭐ 7,075 | 🐛 178 | 🌐 Python | 📅 2026-11-19 - Needs a GPU.
+* [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) ⭐ 19,629 | 🐛 293 | 🌐 Python | 📅 2026-06-01 - Needs a GPU.
+* [MuseTalk](https://github.com/TMElyralab/MuseTalk) ⭐ 7,092 | 🐛 178 | 🌐 Python | 📅 2026-11-30 - Needs a GPU.
 
 ### [Opus Clip](https://www.opus.pro)
 
-* [OpenShorts](https://github.com/mutonby/openshorts) ⭐ 10,064 | 🐛 40 | 🌐 Python | 📅 2026-11-27
-* [FunClip](https://github.com/modelscope/FunClip) ⭐ 6,650 | 🐛 19 | 🌐 Python | 📅 2026-11-01
-* [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) ⭐ 6,625 | 🐛 32 | 🌐 Python | 📅 2026-11-24
+* [OpenShorts](https://github.com/mutonby/openshorts) ⭐ 10,111 | 🐛 41 | 🌐 Python | 📅 2026-11-30
+* [FunClip](https://github.com/modelscope/FunClip) ⭐ 6,653 | 🐛 19 | 🌐 Python | 📅 2026-11-01
+* [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) ⭐ 6,649 | 🐛 32 | 🌐 Python | 📅 2026-11-30
 
 ### [Runway](https://runwayml.com) / [Kling](https://klingai.com)
 
-* [Wan](https://github.com/Wan-Video/Wan2.1) ⭐ 17,518 | 🐛 394 | 🌐 Python | 📅 2026-03-05 - Needs a GPU with a lot of VRAM.
-* [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) ⭐ 12,843 | 🐛 188 | 🌐 Python | 📅 2026-10-08 - Needs a GPU with a lot of VRAM.
-* [LTX-Video](https://github.com/Lightricks/LTX-Video) ⭐ 11,533 | 🐛 110 | 🌐 Python | 📅 2026-11-02 - Needs a GPU with a lot of VRAM.
+* [Wan](https://github.com/Wan-Video/Wan2.1) ⭐ 17,529 | 🐛 394 | 🌐 Python | 📅 2026-03-05 - Needs a GPU with a lot of VRAM.
+* [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) ⭐ 12,850 | 🐛 188 | 🌐 Python | 📅 2026-10-08 - Needs a GPU with a lot of VRAM.
+* [LTX-Video](https://github.com/Lightricks/LTX-Video) ⭐ 11,545 | 🐛 110 | 🌐 Python | 📅 2026-11-02 - Needs a GPU with a lot of VRAM.
 
 ## Documents and Writing
 
 ### [Adobe Acrobat](https://www.adobe.com/acrobat.html)
 
-* [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐ 97,694 | 🐛 486 | 🌐 TypeScript | 📅 2026-11-29
-* [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) ⭐ 35,431 | 🐛 69 | 🌐 Python | 📅 2026-11-27
-* [PdfCraft](https://github.com/storytold/pdfcraft) ⭐ 22,061 | 🐛 3,922 | 🌐 Rust | 📅 2026-11-29 - Early alpha.
-* [PDF Arranger](https://github.com/pdfarranger/pdfarranger) ⭐ 6,090 | 🐛 95 | 🌐 Python | 📅 2026-11-13
+* [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐ 97,780 | 🐛 474 | 🌐 TypeScript | 📅 2026-11-30
+* [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) ⭐ 35,442 | 🐛 71 | 🌐 Python | 📅 2026-11-30
+* [PdfCraft](https://github.com/storytold/pdfcraft) ⭐ 22,190 | 🐛 4,008 | 🌐 Rust | 📅 2026-11-30 - Early alpha.
+* [PDF Arranger](https://github.com/pdfarranger/pdfarranger) ⭐ 6,092 | 🐛 95 | 🌐 Python | 📅 2026-11-13
 
 ### [DeepL](https://deepl.com)
 
-* [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ⭐ 17,882 | 🐛 138 | 🌐 Python | 📅 2026-11-25
+* [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ⭐ 17,892 | 🐛 138 | 🌐 Python | 📅 2026-11-25
 
 ### [Grammarly](https://grammarly.com)
 
-* [LanguageTool](https://github.com/languagetool-org/languagetool) ⭐ 15,314 | 🐛 2,169 | 🌐 Java | 📅 2026-11-29
+* [LanguageTool](https://github.com/languagetool-org/languagetool) ⭐ 15,317 | 🐛 2,169 | 🌐 Java | 📅 2026-11-30
 
 ### [Marked](https://marked2app.com)
 
-* [Glim](https://github.com/glimapp/glim) ⭐ 50 | 🐛 20 | 🌐 Rust | 📅 2026-11-28 - macOS Markdown preview with Mermaid diagrams, formulas and basic source editing.
+* [Glim](https://github.com/glimapp/glim) ⭐ 51 | 🐛 20 | 🌐 Rust | 📅 2026-11-30 - macOS Markdown preview with Mermaid diagrams, formulas and basic source editing.
 
 ### [Mathpix](https://mathpix.com)
 
-* [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) ⭐ 93,447 | 🐛 297 | 🌐 Python | 📅 2026-09-16
-* [MinerU](https://github.com/opendatalab/MinerU) ⭐ 84,491 | 🐛 28 | 🌐 Python | 📅 2026-11-29
-* [Marker](https://github.com/datalab-to/marker) ⭐ 41,116 | 🐛 90 | 🌐 Python | 📅 2026-11-28 - PDF to Markdown, including formulas.
+* [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) ⭐ 93,506 | 🐛 301 | 🌐 Python | 📅 2026-09-16
+* [MinerU](https://github.com/opendatalab/MinerU) ⭐ 84,549 | 🐛 14 | 🌐 Python | 📅 2026-11-30
+* [Marker](https://github.com/datalab-to/marker) ⭐ 41,135 | 🐛 91 | 🌐 Python | 📅 2026-11-28 - PDF to Markdown, including formulas.
 
 ## Learning
 
@@ -342,67 +342,67 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Quizlet](https://quizlet.com)
 
-* [Anki](https://github.com/ankitects/anki) ⭐ 33,109 | 🐛 611 | 🌐 Rust | 📅 2026-11-29
-* [Revu](https://github.com/JuliusBrussee/revu-swift) ⭐ 389 | 🐛 6 | 🌐 Swift | 📅 2026-04-12
-* [Ordkort](https://github.com/silicq/ordkort) ⭐ 18 | 🐛 7 | 🌐 HTML | 📅 2026-11-19
+* [Anki](https://github.com/ankitects/anki) ⭐ 33,134 | 🐛 616 | 🌐 Rust | 📅 2026-11-30
+* [Revu](https://github.com/JuliusBrussee/revu-swift) ⭐ 390 | 🐛 6 | 🌐 Swift | 📅 2026-04-12
+* [Ordkort](https://github.com/silicq/ordkort) ⭐ 19 | 🐛 7 | 🌐 HTML | 📅 2026-11-19
 
 ## Media and Entertainment
 
 ### [Audible](https://audible.com)
 
-* [Audiobookshelf](https://github.com/advplyr/audiobookshelf) ⭐ 15,166 | 🐛 1,308 | 🌐 JavaScript | 📅 2026-11-28
+* [Audiobookshelf](https://github.com/advplyr/audiobookshelf) ⭐ 15,177 | 🐛 1,313 | 🌐 JavaScript | 📅 2026-11-29
 
 ### [Kindle Unlimited](https://www.amazon.com/kindle-dbs/hz/subscribe/ku)
 
-* [Calibre-Web](https://github.com/janeczku/calibre-web) ⭐ 18,633 | 🐛 415 | 🌐 Fluent | 📅 2026-11-29
-* [Kavita](https://github.com/Kareadita/Kavita) ⭐ 12,204 | 🐛 168 | 🌐 C# | 📅 2026-11-28
+* [Calibre-Web](https://github.com/janeczku/calibre-web) ⭐ 18,635 | 🐛 415 | 🌐 Fluent | 📅 2026-11-29
+* [Kavita](https://github.com/Kareadita/Kavita) ⭐ 12,215 | 🐛 169 | 🌐 C# | 📅 2026-11-30
 
 ### [Netflix](https://netflix.com)
 
-* [Jellyfin](https://github.com/jellyfin/jellyfin) ⭐ 59,885 | 🐛 954 | 🌐 C# | 📅 2026-11-29 - For your own media library.
+* [Jellyfin](https://github.com/jellyfin/jellyfin) ⭐ 59,932 | 🐛 964 | 🌐 C# | 📅 2026-11-29 - For your own media library.
 
 ### [Spotify](https://spotify.com)
 
-* [Jellyfin](https://github.com/jellyfin/jellyfin) ⭐ 59,885 | 🐛 954 | 🌐 C# | 📅 2026-11-29 - For your own music library.
-* [Navidrome](https://github.com/navidrome/navidrome) ⭐ 25,045 | 🐛 218 | 🌐 Go | 📅 2026-11-29 - For your own music library.
+* [Jellyfin](https://github.com/jellyfin/jellyfin) ⭐ 59,932 | 🐛 964 | 🌐 C# | 📅 2026-11-29 - For your own music library.
+* [Navidrome](https://github.com/navidrome/navidrome) ⭐ 25,082 | 🐛 217 | 🌐 Go | 📅 2026-11-30 - For your own music library.
 
 ### [Twitch](https://twitch.tv)
 
-* [Owncast](https://github.com/owncast/owncast) ⭐ 11,705 | 🐛 188 | 🌐 Go | 📅 2026-11-28
+* [Owncast](https://github.com/owncast/owncast) ⭐ 11,709 | 🐛 188 | 🌐 Go | 📅 2026-11-28
 
 ### [YouTube](https://youtube.com)
 
-* [PeerTube](https://github.com/Chocobozzz/PeerTube) ⭐ 15,440 | 🐛 662 | 🌐 TypeScript | 📅 2026-11-27
+* [PeerTube](https://github.com/Chocobozzz/PeerTube) ⭐ 15,438 | 🐛 662 | 🌐 TypeScript | 📅 2026-11-30
 
 ## Cloud Storage and Office
 
 ### [Google Calendar](https://calendar.google.com)
 
-* [Radicale](https://github.com/Kozea/Radicale) ⭐ 5,267 | 🐛 17 | 🌐 Python | 📅 2026-11-28 - CalDAV and CardDAV server.
+* [Radicale](https://github.com/Kozea/Radicale) ⭐ 5,271 | 🐛 16 | 🌐 Python | 📅 2026-11-30 - CalDAV and CardDAV server.
 
 ### [Google Docs](https://docs.google.com)
 
-* [CryptPad](https://github.com/cryptpad/cryptpad) ⭐ 8,112 | 🐛 379 | 🌐 JavaScript | 📅 2026-11-27
-* [HedgeDoc](https://github.com/hedgedoc/hedgedoc) ⭐ 7,533 | 🐛 278 | 🌐 TypeScript | 📅 2026-11-28 - Collaborative Markdown editor, successor of CodiMD.
-* [ONLYOFFICE](https://github.com/ONLYOFFICE/DocumentServer) ⭐ 7,176 | 🐛 1,163 | 🌐 Shell | 📅 2026-11-13
-* [Collabora Online](https://github.com/CollaboraOnline/online) ⭐ 3,410 | 🐛 879 | 🌐 Shell | 📅 2026-11-21
+* [CryptPad](https://github.com/cryptpad/cryptpad) ⭐ 8,116 | 🐛 378 | 🌐 JavaScript | 📅 2026-11-30
+* [HedgeDoc](https://github.com/hedgedoc/hedgedoc) ⭐ 7,533 | 🐛 281 | 🌐 TypeScript | 📅 2026-11-29 - Collaborative Markdown editor, successor of CodiMD.
+* [ONLYOFFICE](https://github.com/ONLYOFFICE/DocumentServer) ⭐ 7,180 | 🐛 1,164 | 🌐 Shell | 📅 2026-11-13
+* [Collabora Online](https://github.com/CollaboraOnline/online) ⭐ 3,410 | 🐛 882 | 🌐 Shell | 📅 2026-11-21
 
 ### [Google Drive](https://drive.google.com)
 
-* [Syncthing](https://github.com/syncthing/syncthing) ⭐ 91,016 | 🐛 404 | 🌐 Go | 📅 2026-11-29 - File sync between devices, without a server.
-* [Nextcloud](https://github.com/nextcloud/server) ⭐ 37,678 | 🐛 4,065 | 🌐 PHP | 📅 2026-11-29
-* [Seafile](https://github.com/haiwen/seafile) ⭐ 15,505 | 🐛 108 | 🌐 C | 📅 2026-11-25
-* [ownCloud](https://github.com/owncloud/core) ⭐ 8,853 | 🐛 147 | 🌐 PHP | 📅 2026-11-29
+* [Syncthing](https://github.com/syncthing/syncthing) ⭐ 91,069 | 🐛 406 | 🌐 Go | 📅 2026-11-30 - File sync between devices, without a server.
+* [Nextcloud](https://github.com/nextcloud/server) ⭐ 37,687 | 🐛 3,945 | 🌐 PHP | 📅 2026-11-30
+* [Seafile](https://github.com/haiwen/seafile) ⭐ 15,506 | 🐛 108 | 🌐 C | 📅 2026-11-25
+* [ownCloud](https://github.com/owncloud/core) ⭐ 8,853 | 🐛 148 | 🌐 PHP | 📅 2026-11-30
 
 ### [Google Maps Timeline](https://www.google.com/maps/timeline)
 
-* [Dawarich](https://github.com/Freika/dawarich) ⭐ 11,047 | 🐛 125 | 🌐 Ruby | 📅 2026-11-28
+* [Dawarich](https://github.com/Freika/dawarich) ⭐ 11,058 | 🐛 132 | 🌐 Ruby | 📅 2026-11-30
 
 ### [Google Photos](https://photos.google.com)
 
-* [Immich](https://github.com/immich-app/immich) ⭐ 120,430 | 🐛 677 | 🌐 TypeScript | 📅 2026-11-29
-* [PhotoPrism](https://github.com/photoprism/photoprism) ⭐ 40,489 | 🐛 461 | 🌐 Go | 📅 2026-11-28
-* [LibrePhotos](https://github.com/LibrePhotos/librephotos) ⭐ 8,187 | 🐛 106 | 🌐 Python | 📅 2026-11-29 - Successor of Ownphotos.
+* [Immich](https://github.com/immich-app/immich) ⭐ 120,535 | 🐛 665 | 🌐 TypeScript | 📅 2026-11-30
+* [PhotoPrism](https://github.com/photoprism/photoprism) ⭐ 40,494 | 🐛 462 | 🌐 Go | 📅 2026-11-30
+* [LibrePhotos](https://github.com/LibrePhotos/librephotos) ⭐ 8,188 | 🐛 115 | 🌐 Python | 📅 2026-11-30 - Successor of Ownphotos.
 
 ### [WeTransfer](https://wetransfer.com)
 
@@ -412,49 +412,49 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Asana](https://asana.com)
 
-* [Leantime](https://github.com/Leantime/leantime) ⭐ 12,158 | 🐛 288 | 🌐 PHP | 📅 2026-11-25
-* [Orbit](https://github.com/Noveum/orbit) ⭐ 86 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-29
+* [Leantime](https://github.com/Leantime/leantime) ⭐ 12,168 | 🐛 289 | 🌐 PHP | 📅 2026-11-25
+* [Orbit](https://github.com/Noveum/orbit) ⭐ 86 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Calendly](https://calendly.com)
 
-* [Cal.diy](https://github.com/calcom/cal.diy) ⭐ 50,479 | 🐛 1,685 | 🌐 TypeScript | 📅 2026-11-13 - Open-source edition of Cal.com.
+* [Cal.diy](https://github.com/calcom/cal.diy) ⭐ 50,502 | 🐛 1,686 | 🌐 TypeScript | 📅 2026-11-13 - Open-source edition of Cal.com.
 
 ### [Evernote](https://evernote.com)
 
-* [Joplin](https://github.com/laurent22/joplin) ⭐ 57,415 | 🐛 671 | 🌐 TypeScript | 📅 2026-11-29 - Includes OCR for attachments.
-* [Trilium](https://github.com/TriliumNext/Trilium) ⭐ 39,141 | 🐛 603 | 🌐 TypeScript | 📅 2026-11-29
-* [Koru](https://github.com/koruworks/mono) ⭐ 58 | 🐛 7 | 🌐 Rust | 📅 2026-11-28
+* [Joplin](https://github.com/laurent22/joplin) ⭐ 57,428 | 🐛 669 | 🌐 TypeScript | 📅 2026-11-30 - Includes OCR for attachments.
+* [Trilium](https://github.com/TriliumNext/Trilium) ⭐ 39,185 | 🐛 560 | 🌐 TypeScript | 📅 2026-11-30
+* [Koru](https://github.com/koruworks/mono) ⭐ 59 | 🐛 7 | 🌐 Rust | 📅 2026-11-30
 
 ### [Feedly](https://feedly.com)
 
-* [FreshRSS](https://github.com/FreshRSS/FreshRSS) ⭐ 16,698 | 🐛 691 | 🌐 PHP | 📅 2026-11-28
-* [Miniflux](https://github.com/miniflux/v2) ⭐ 9,989 | 🐛 292 | 🌐 Go | 📅 2026-11-28
+* [FreshRSS](https://github.com/FreshRSS/FreshRSS) ⭐ 16,710 | 🐛 690 | 🌐 PHP | 📅 2026-11-30
+* [Miniflux](https://github.com/miniflux/v2) ⭐ 9,993 | 🐛 295 | 🌐 Go | 📅 2026-11-29
 
 ### [Miro](https://miro.com)
 
-* [tiko](https://github.com/tiko-run/tiko) ⭐ 39 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-29
+* [tiko](https://github.com/tiko-run/tiko) ⭐ 41 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Notion](https://notion.so)
 
-* [AFFiNE](https://github.com/toeverything/AFFiNE) ⭐ 80,149 | 🐛 660 | 🌐 TypeScript | 📅 2026-11-29
-* [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ⭐ 79,748 | 🐛 1,060 | 🌐 Dart | 📅 2026-11-15
-* [Outline](https://github.com/outline/outline) ⭐ 41,411 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-29
+* [AFFiNE](https://github.com/toeverything/AFFiNE) ⭐ 80,722 | 🐛 653 | 🌐 TypeScript | 📅 2026-11-30
+* [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ⭐ 79,804 | 🐛 1,062 | 🌐 Dart | 📅 2026-11-15
+* [Outline](https://github.com/outline/outline) ⭐ 41,424 | 🐛 50 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Pocket](https://getpocket.com) / [Instapaper](https://instapaper.com)
 
-* [Wallabag](https://github.com/wallabag/wallabag) ⭐ 13,073 | 🐛 740 | 🌐 PHP | 📅 2026-11-29
+* [Wallabag](https://github.com/wallabag/wallabag) ⭐ 13,076 | 🐛 731 | 🌐 PHP | 📅 2026-11-30
 * [Readeck](https://codeberg.org/readeck/readeck)
 
 ### [Todoist](https://todoist.com)
 
-* [Vikunja](https://github.com/go-vikunja/vikunja) ⭐ 6,207 | 🐛 259 | 🌐 Go | 📅 2026-11-29
+* [Vikunja](https://github.com/go-vikunja/vikunja) ⭐ 6,215 | 🐛 265 | 🌐 Go | 📅 2026-11-30
 
 ### [Trello](https://trello.com)
 
-* [Wekan](https://github.com/wekan/wekan) ⭐ 21,179 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29
-* [Planka](https://github.com/plankanban/planka) ⭐ 12,719 | 🐛 376 | 🌐 JavaScript | 📅 2026-11-24
-* [Kanboard](https://github.com/kanboard/kanboard) ⭐ 9,986 | 🐛 144 | 🌐 PHP | 📅 2026-11-25
-* [Taiga](https://github.com/taigaio/taiga-back) ⭐ 858 | 🐛 99 | 🌐 Python | 📅 2026-11-29
+* [Wekan](https://github.com/wekan/wekan) ⭐ 21,180 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-29
+* [Planka](https://github.com/plankanban/planka) ⭐ 12,723 | 🐛 376 | 🌐 JavaScript | 📅 2026-11-24
+* [Kanboard](https://github.com/kanboard/kanboard) ⭐ 9,990 | 🐛 144 | 🌐 PHP | 📅 2026-11-30
+* [Taiga](https://github.com/taigaio/taiga-back) ⭐ 859 | 🐛 100 | 🌐 Python | 📅 2026-11-29
 
 ### [Workona](https://workona.com) / [Toby](https://www.gettoby.com)
 
@@ -462,117 +462,117 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Zapier](https://zapier.com)
 
-* [n8n](https://github.com/n8n-io/n8n) ⭐ 212,448 | 🐛 1,311 | 🌐 TypeScript | 📅 2026-11-29 - Uses a fair-code license, not an OSI-approved one.
-* [Huginn](https://github.com/huginn/huginn) ⭐ 50,663 | 🐛 698 | 🌐 Ruby | 📅 2026-11-29
-* [Activepieces](https://github.com/activepieces/activepieces) ⭐ 25,782 | 🐛 960 | 🌐 TypeScript | 📅 2026-11-29
+* [n8n](https://github.com/n8n-io/n8n) ⭐ 212,598 | 🐛 1,338 | 🌐 TypeScript | 📅 2026-11-30 - Uses a fair-code license, not an OSI-approved one.
+* [Huginn](https://github.com/huginn/huginn) ⭐ 50,675 | 🐛 689 | 🌐 Ruby | 📅 2026-11-29
+* [Activepieces](https://github.com/activepieces/activepieces) ⭐ 25,803 | 🐛 935 | 🌐 TypeScript | 📅 2026-11-30
 
 ## Communication
 
 ### [Disqus](https://disqus.com)
 
-* [Remark42](https://github.com/umputun/remark42) ⭐ 5,656 | 🐛 33 | 🌐 Go | 📅 2026-11-29
-* [Isso](https://github.com/isso-comments/isso) ⭐ 5,315 | 🐛 64 | 🌐 Python | 📅 2026-10-25
+* [Remark42](https://github.com/umputun/remark42) ⭐ 5,657 | 🐛 35 | 🌐 Go | 📅 2026-11-30
+* [Isso](https://github.com/isso-comments/isso) ⭐ 5,314 | 🐛 64 | 🌐 Python | 📅 2026-11-29
 
 ### [Slack](https://slack.com)
 
-* [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ⭐ 46,510 | 🐛 4,504 | 🌐 TypeScript | 📅 2026-11-29
-* [Mattermost](https://github.com/mattermost/mattermost) ⭐ 39,739 | 🐛 1,174 | 🌐 TypeScript | 📅 2026-11-28
-* [Zulip](https://github.com/zulip/zulip) ⭐ 26,333 | 🐛 2,073 | 🌐 Python | 📅 2026-11-29
-* [Element](https://github.com/element-hq/element-web) ⭐ 13,685 | 🐛 3,710 | 🌐 TypeScript | 📅 2026-11-27 - Matrix client, formerly Riot.
-* [Mezon](https://github.com/mezonai/mezon) ⭐ 2,033 | 🐛 93 | 🌐 TypeScript | 📅 2026-11-29
-* [Wire](https://github.com/wireapp/wire-webapp) ⭐ 1,195 | 🐛 51 | 🌐 TypeScript | 📅 2026-11-29
+* [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ⭐ 46,533 | 🐛 4,512 | 🌐 TypeScript | 📅 2026-11-30
+* [Mattermost](https://github.com/mattermost/mattermost) ⭐ 39,745 | 🐛 1,175 | 🌐 TypeScript | 📅 2026-11-30
+* [Zulip](https://github.com/zulip/zulip) ⭐ 26,342 | 🐛 2,065 | 🌐 Python | 📅 2026-11-30
+* [Element](https://github.com/element-hq/element-web) ⭐ 13,688 | 🐛 3,712 | 🌐 TypeScript | 📅 2026-11-30 - Matrix client, formerly Riot.
+* [Mezon](https://github.com/mezonai/mezon) ⭐ 2,032 | 🐛 103 | 🌐 TypeScript | 📅 2026-11-30
+* [Wire](https://github.com/wireapp/wire-webapp) ⭐ 1,195 | 🐛 51 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Zoom](https://zoom.com)
 
-* [Jitsi Meet](https://github.com/jitsi/jitsi-meet) ⭐ 30,325 | 🐛 284 | 🌐 TypeScript | 📅 2026-11-27
+* [Jitsi Meet](https://github.com/jitsi/jitsi-meet) ⭐ 30,329 | 🐛 288 | 🌐 TypeScript | 📅 2026-11-30
 
 ## Security and Networking
 
 ### [1Password](https://1password.com)
 
-* [Vaultwarden](https://github.com/dani-garcia/vaultwarden) ⭐ 71,805 | 🐛 71 | 🌐 Rust | 📅 2026-11-25 - Lightweight server compatible with Bitwarden clients.
-* [KeePassXC](https://github.com/keepassxreboot/keepassxc) ⭐ 30,271 | 🐛 1,043 | 🌐 C++ | 📅 2026-11-29
-* [Bitwarden](https://github.com/bitwarden/server) ⭐ 20,760 | 🐛 312 | 🌐 C# | 📅 2026-11-28
-* [Padloc](https://github.com/padloc/padloc) ⭐ 2,947 | 🐛 99 | 🌐 JavaScript | 📅 2026-11-28
+* [Vaultwarden](https://github.com/dani-garcia/vaultwarden) ⭐ 71,873 | 🐛 63 | 🌐 Rust | 📅 2026-11-30 - Lightweight server compatible with Bitwarden clients.
+* [KeePassXC](https://github.com/keepassxreboot/keepassxc) ⭐ 30,288 | 🐛 1,034 | 🌐 C++ | 📅 2026-11-30
+* [Bitwarden](https://github.com/bitwarden/server) ⭐ 20,764 | 🐛 314 | 🌐 C# | 📅 2026-11-30
+* [Padloc](https://github.com/padloc/padloc) ⭐ 2,948 | 🐛 98 | 🌐 JavaScript | 📅 2026-11-30
 * [Passwordcockpit](https://github.com/passwordcockpit/passwordcockpit) ⭐ 138 | 🐛 5 | 🌐 Dockerfile | 📅 2026-11-27
 
 ### [Auth0](https://auth0.com)
 
-* [Keycloak](https://github.com/keycloak/keycloak) ⭐ 38,120 | 🐛 3,683 | 🌐 Java | 📅 2026-11-29
-* [Authentik](https://github.com/goauthentik/authentik) ⭐ 26,507 | 🐛 955 | 🌐 Python | 📅 2026-11-29
-* [Authgear](https://github.com/authgear/authgear-server) ⭐ 2,163 | 🐛 357 | 🌐 Go | 📅 2026-11-27
+* [Keycloak](https://github.com/keycloak/keycloak) ⭐ 38,138 | 🐛 3,683 | 🌐 Java | 📅 2026-11-30
+* [Authentik](https://github.com/goauthentik/authentik) ⭐ 26,520 | 🐛 989 | 🌐 Python | 📅 2026-11-30
+* [Authgear](https://github.com/authgear/authgear-server) ⭐ 2,165 | 🐛 357 | 🌐 Go | 📅 2026-11-27
 
 ### [Cloudflare Tunnel](https://www.cloudflare.com/products/tunnel/) / [ngrok](https://ngrok.com)
 
-* [frp](https://github.com/fatedier/frp) ⭐ 110,859 | 🐛 55 | 🌐 Go | 📅 2026-11-10
-* [Pangolin](https://github.com/fosrl/pangolin) ⭐ 24,034 | 🐛 147 | 🌐 TypeScript | 📅 2026-11-27
-* [NSL.SH](https://github.com/Yundera/mesh-router-root) ⭐ 57 | 🐛 0 | 📅 2026-11-28
+* [frp](https://github.com/fatedier/frp) ⭐ 110,890 | 🐛 52 | 🌐 Go | 📅 2026-11-10
+* [Pangolin](https://github.com/fosrl/pangolin) ⭐ 24,056 | 🐛 145 | 🌐 TypeScript | 📅 2026-11-30
+* [NSL.SH](https://github.com/Yundera/mesh-router-root) ⭐ 57 | 🐛 0 | 📅 2026-11-30
 
 ### [HashiCorp Vault](https://www.vaultproject.io)
 
-* [OpenBao](https://github.com/openbao/openbao) ⭐ 9,314 | 🐛 375 | 🌐 Go | 📅 2026-11-26
+* [OpenBao](https://github.com/openbao/openbao) ⭐ 9,333 | 🐛 377 | 🌐 Go | 📅 2026-11-30
 
 ### [NextDNS](https://nextdns.io)
 
-* [Pi-hole](https://github.com/pi-hole/pi-hole) ⭐ 62,285 | 🐛 38 | 🌐 Shell | 📅 2026-11-29
-* [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) ⭐ 38,934 | 🐛 1,299 | 🌐 TypeScript | 📅 2026-11-27
+* [Pi-hole](https://github.com/pi-hole/pi-hole) ⭐ 62,304 | 🐛 37 | 🌐 Shell | 📅 2026-11-29
+* [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) ⭐ 38,971 | 🐛 1,293 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Tailscale](https://tailscale.com)
 
-* [Headscale](https://github.com/juanfont/headscale) ⭐ 46,214 | 🐛 108 | 🌐 Go | 📅 2026-11-29
+* [Headscale](https://github.com/juanfont/headscale) ⭐ 46,265 | 🐛 110 | 🌐 Go | 📅 2026-11-30
 
 ### [TeamViewer](https://www.teamviewer.com)
 
-* [RustDesk](https://github.com/rustdesk/rustdesk) ⭐ 132,029 | 🐛 237 | 🌐 Rust | 📅 2026-11-29
-* [MeshCentral](https://github.com/Ylianst/MeshCentral) ⭐ 7,781 | 🐛 164 | 🌐 JavaScript | 📅 2026-11-27
-* [Apache Guacamole](https://github.com/apache/guacamole-server) ⭐ 4,061 | 🐛 82 | 🌐 C | 📅 2026-11-28
+* [RustDesk](https://github.com/rustdesk/rustdesk) ⭐ 132,223 | 🐛 234 | 🌐 Rust | 📅 2026-11-30
+* [MeshCentral](https://github.com/Ylianst/MeshCentral) ⭐ 7,792 | 🐛 161 | 🌐 JavaScript | 📅 2026-11-30
+* [Apache Guacamole](https://github.com/apache/guacamole-server) ⭐ 4,063 | 🐛 78 | 🌐 C | 📅 2026-11-30
 
 ## Developer Tools
 
 ### [Datadog](https://datadoghq.com) / [New Relic](https://newrelic.com)
 
-* [Grafana](https://github.com/grafana/grafana) ⭐ 78,318 | 🐛 3,265 | 🌐 Go | 📅 2026-11-29 - Pair it with [Prometheus](https://github.com/prometheus/prometheus) ⭐ 68,026 | 🐛 1,187 | 🌐 Go | 📅 2026-11-29.
-* [SigNoz](https://github.com/SigNoz/signoz) ⭐ 32,757 | 🐛 1,665 | 🌐 TypeScript | 📅 2026-11-28
+* [Grafana](https://github.com/grafana/grafana) ⭐ 78,351 | 🐛 3,275 | 🌐 Go | 📅 2026-11-30 - Pair it with [Prometheus](https://github.com/prometheus/prometheus) ⭐ 68,052 | 🐛 1,179 | 🌐 Go | 📅 2026-11-30.
+* [SigNoz](https://github.com/SigNoz/signoz) ⭐ 32,765 | 🐛 1,665 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Docker Hub](https://hub.docker.com)
 
-* [Harbor](https://github.com/goharbor/harbor) ⭐ 29,830 | 🐛 1,094 | 🌐 Go | 📅 2026-11-27
+* [Harbor](https://github.com/goharbor/harbor) ⭐ 29,836 | 🐛 1,094 | 🌐 Go | 📅 2026-11-30
 
 ### [GitHub](https://github.com)
 
-* [Gitea](https://github.com/go-gitea/gitea) ⭐ 59,354 | 🐛 2,186 | 🌐 Go | 📅 2026-11-29
-* [Gogs](https://github.com/gogs/gogs) ⭐ 48,015 | 🐛 761 | 🌐 Go | 📅 2026-11-26
-* [OneDev](https://github.com/theonedev/onedev) ⭐ 15,386 | 🐛 0 | 🌐 Java | 📅 2026-11-29
+* [Gitea](https://github.com/go-gitea/gitea) ⭐ 59,387 | 🐛 2,183 | 🌐 Go | 📅 2026-11-30
+* [Gogs](https://github.com/gogs/gogs) ⭐ 48,018 | 🐛 763 | 🌐 Go | 📅 2026-11-26
+* [OneDev](https://github.com/theonedev/onedev) ⭐ 15,382 | 🐛 0 | 🌐 Java | 📅 2026-11-29
 * [Forgejo](https://codeberg.org/forgejo/forgejo)
 * [GitLab CE](https://gitlab.com/gitlab-org/gitlab)
 * [Pagure](https://pagure.io/pagure)
 
 ### [GitHub Actions](https://github.com/features/actions)
 
-* [act](https://github.com/nektos/act) ⭐ 72,823 | 🐛 306 | 🌐 Go | 📅 2026-11-27 - Runs GitHub Actions locally.
-* [Jenkins](https://github.com/jenkinsci/jenkins) ⭐ 26,827 | 🐛 3,636 | 🌐 Java | 📅 2026-11-29
-* [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) ⭐ 8,302 | 🐛 376 | 🌐 Go | 📅 2026-11-29
+* [act](https://github.com/nektos/act) ⭐ 72,839 | 🐛 306 | 🌐 Go | 📅 2026-11-27 - Runs GitHub Actions locally.
+* [Jenkins](https://github.com/jenkinsci/jenkins) ⭐ 26,834 | 🐛 3,627 | 🌐 Java | 📅 2026-11-30
+* [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) ⭐ 8,306 | 🐛 381 | 🌐 Go | 📅 2026-11-30
 
 ### [Jira](https://www.atlassian.com/software/jira)
 
-* [Plane](https://github.com/makeplane/plane) ⭐ 63,362 | 🐛 1,207 | 🌐 TypeScript | 📅 2026-11-27
-* [OpenProject](https://github.com/opf/openproject) ⭐ 17,845 | 🐛 369 | 🌐 Ruby | 📅 2026-11-29
-* [Redmine](https://github.com/redmine/redmine) ⭐ 6,103 | 🐛 3 | 🌐 Ruby | 📅 2026-11-28
+* [Plane](https://github.com/makeplane/plane) ⭐ 63,500 | 🐛 1,208 | 🌐 TypeScript | 📅 2026-11-27
+* [OpenProject](https://github.com/opf/openproject) ⭐ 17,877 | 🐛 363 | 🌐 Ruby | 📅 2026-11-30
+* [Redmine](https://github.com/redmine/redmine) ⭐ 6,104 | 🐛 3 | 🌐 Ruby | 📅 2026-11-28
 
 ### [Mailtrap](https://mailtrap.io)
 
-* [Mailpit](https://github.com/axllent/mailpit) ⭐ 11,059 | 🐛 2 | 🌐 Go | 📅 2026-11-29 - Email testing.
+* [Mailpit](https://github.com/axllent/mailpit) ⭐ 11,077 | 🐛 2 | 🌐 Go | 📅 2026-11-29 - Email testing.
 
 ### [Npm](https://www.npmjs.com)
 
-* [Verdaccio](https://github.com/verdaccio/verdaccio) ⭐ 18,023 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-29
+* [Verdaccio](https://github.com/verdaccio/verdaccio) ⭐ 18,024 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-29
 * [Nexus](https://github.com/sonatype/nexus-public) ⭐ 2,723 | 🐛 325 | 🌐 Java | 📅 2026-11-05
 
 ### [Postman](https://www.postman.com)
 
-* [Hoppscotch](https://github.com/hoppscotch/hoppscotch) ⭐ 81,015 | 🐛 929 | 🌐 TypeScript | 📅 2026-11-27 - Formerly Postwoman.
-* [Bruno](https://github.com/usebruno/bruno) ⭐ 48,637 | 🐛 2,019 | 🌐 JavaScript | 📅 2026-11-27
-* [Voiden](https://github.com/VoidenHQ/voiden) ⭐ 1,909 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-27
+* [Hoppscotch](https://github.com/hoppscotch/hoppscotch) ⭐ 81,021 | 🐛 928 | 🌐 TypeScript | 📅 2026-11-30 - Formerly Postwoman.
+* [Bruno](https://github.com/usebruno/bruno) ⭐ 48,663 | 🐛 2,013 | 🌐 JavaScript | 📅 2026-11-30
+* [Voiden](https://github.com/VoidenHQ/voiden) ⭐ 1,917 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Resend](https://resend.com)
 
@@ -580,108 +580,108 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Sentry](https://sentry.io)
 
-* [Sentry self-hosted](https://github.com/getsentry/self-hosted) ⭐ 9,660 | 🐛 140 | 🌐 Shell | 📅 2026-11-27
+* [Sentry self-hosted](https://github.com/getsentry/self-hosted) ⭐ 9,661 | 🐛 141 | 🌐 Shell | 📅 2026-11-30
 * [GlitchTip](https://gitlab.com/glitchtip/glitchtip-backend)
 
 ### [SonarCloud](https://sonarcloud.io)
 
-* [SonarQube Community](https://github.com/SonarSource/sonarqube) ⭐ 11,228 | 🐛 2 | 🌐 Java | 📅 2026-11-28
+* [SonarQube Community](https://github.com/SonarSource/sonarqube) ⭐ 11,229 | 🐛 0 | 🌐 Java | 📅 2026-11-28
 
 ### [TestRail](https://testrail.com)
 
-* [Kiwi TCMS](https://github.com/kiwitcms/Kiwi) ⭐ 1,304 | 🐛 116 | 🌐 Python | 📅 2026-11-26
+* [Kiwi TCMS](https://github.com/kiwitcms/Kiwi) ⭐ 1,304 | 🐛 118 | 🌐 Python | 📅 2026-11-30
 
 ### [UptimeRobot](https://uptimerobot.com)
 
-* [Uptime Kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,025 | 🐛 869 | 🌐 JavaScript | 📅 2026-11-29
+* [Uptime Kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,053 | 🐛 871 | 🌐 JavaScript | 📅 2026-11-30
 
 ## Hosting and Infrastructure
 
 ### [Algolia](https://algolia.com)
 
-* [Elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 78,822 | 🐛 6,717 | 🌐 Java | 📅 2026-11-29
-* [Meilisearch](https://github.com/meilisearch/meilisearch) ⭐ 60,044 | 🐛 322 | 🌐 Rust | 📅 2026-11-26
-* [Typesense](https://github.com/typesense/typesense) ⭐ 27,188 | 🐛 947 | 🌐 C++ | 📅 2026-11-27
-* [Sonic](https://github.com/valeriansaliou/sonic) ⭐ 21,398 | 🐛 51 | 🌐 Rust | 📅 2026-11-10
-* [OpenSearch](https://github.com/opensearch-project/OpenSearch) ⭐ 14,087 | 🐛 3,387 | 🌐 Java | 📅 2026-11-28
+* [Elasticsearch](https://github.com/elastic/elasticsearch) ⭐ 78,859 | 🐛 6,714 | 🌐 Java | 📅 2026-11-30
+* [Meilisearch](https://github.com/meilisearch/meilisearch) ⭐ 60,060 | 🐛 320 | 🌐 Rust | 📅 2026-11-30
+* [Typesense](https://github.com/typesense/typesense) ⭐ 27,192 | 🐛 950 | 🌐 C++ | 📅 2026-11-27
+* [Sonic](https://github.com/valeriansaliou/sonic) ⭐ 21,400 | 🐛 51 | 🌐 Rust | 📅 2026-11-10
+* [OpenSearch](https://github.com/opensearch-project/OpenSearch) ⭐ 14,095 | 🐛 3,397 | 🌐 Java | 📅 2026-11-30
 
 ### [Amazon S3](https://aws.amazon.com/s3)
 
-* [SeaweedFS](https://github.com/seaweedfs/seaweedfs) ⭐ 36,311 | 🐛 692 | 🌐 Go | 📅 2026-11-29
-* [Ceph](https://github.com/ceph/ceph) ⭐ 17,274 | 🐛 2,175 | 🌐 C++ | 📅 2026-11-29
-* [OpenStack Swift](https://github.com/openstack/swift) ⭐ 2,804 | 🐛 0 | 🌐 Python | 📅 2026-11-27
+* [SeaweedFS](https://github.com/seaweedfs/seaweedfs) ⭐ 36,330 | 🐛 721 | 🌐 Go | 📅 2026-11-30
+* [Ceph](https://github.com/ceph/ceph) ⭐ 17,280 | 🐛 2,151 | 🌐 C++ | 📅 2026-11-30
+* [OpenStack Swift](https://github.com/openstack/swift) ⭐ 2,803 | 🐛 0 | 🌐 Python | 📅 2026-11-27
 * [Garage](https://git.deuxfleurs.fr/Deuxfleurs/garage)
 
 ### [cPanel](https://cpanel.net)
 
-* [Webmin](https://github.com/webmin/webmin) ⭐ 6,145 | 🐛 127 | 🌐 HTML | 📅 2026-11-29
-* [HestiaCP](https://github.com/hestiacp/hestiacp) ⭐ 4,606 | 🐛 207 | 🌐 Shell | 📅 2026-11-28
+* [Webmin](https://github.com/webmin/webmin) ⭐ 6,149 | 🐛 128 | 🌐 HTML | 📅 2026-11-29
+* [HestiaCP](https://github.com/hestiacp/hestiacp) ⭐ 4,607 | 🐛 197 | 🌐 Shell | 📅 2026-11-30
 * [Vesta](https://github.com/outroll/vesta) ⭐ 3,087 | 🐛 425 | 🌐 PHP | 📅 2026-10-22
 
 ### [Firebase](https://firebase.google.com)
 
-* [Supabase](https://github.com/supabase/supabase) ⭐ 115,611 | 🐛 1,367 | 🌐 TypeScript | 📅 2026-11-29
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,634 | 🐛 627 | 🌐 TypeScript | 📅 2026-11-29
+* [Supabase](https://github.com/supabase/supabase) ⭐ 115,671 | 🐛 1,367 | 🌐 TypeScript | 📅 2026-11-30
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,671 | 🐛 635 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Heroku](https://heroku.com)
 
-* [Coolify](https://github.com/coollabsio/coolify) ⭐ 67,251 | 🐛 49 | 🌐 PHP | 📅 2026-11-29
-* [Dokku](https://github.com/dokku/dokku) ⭐ 32,241 | 🐛 24 | 🌐 Go | 📅 2026-11-29
-* [OpenFaaS](https://github.com/openfaas/faas) ⭐ 26,271 | 🐛 31 | 🌐 Go | 📅 2026-10-23
-* [CapRover](https://github.com/caprover/caprover) ⭐ 15,209 | 🐛 180 | 🌐 TypeScript | 📅 2026-11-28
-* [Tsuru](https://github.com/tsuru/tsuru) ⭐ 5,333 | 🐛 25 | 🌐 Go | 📅 2026-11-27
-* [Peon](https://github.com/Peon-sh/Peon) ⭐ 105 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-29
+* [Coolify](https://github.com/coollabsio/coolify) ⭐ 67,354 | 🐛 47 | 🌐 PHP | 📅 2026-11-30
+* [Dokku](https://github.com/dokku/dokku) ⭐ 32,246 | 🐛 24 | 🌐 Go | 📅 2026-11-30
+* [OpenFaaS](https://github.com/openfaas/faas) ⭐ 26,272 | 🐛 31 | 🌐 Go | 📅 2026-10-23
+* [CapRover](https://github.com/caprover/caprover) ⭐ 15,208 | 🐛 178 | 🌐 TypeScript | 📅 2026-11-30
+* [Tsuru](https://github.com/tsuru/tsuru) ⭐ 5,333 | 🐛 27 | 🌐 Go | 📅 2026-11-27
+* [Peon](https://github.com/Peon-sh/Peon) ⭐ 105 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Netlify](https://netlify.com)
 
-* [Coolify](https://github.com/coollabsio/coolify) ⭐ 67,251 | 🐛 49 | 🌐 PHP | 📅 2026-11-29
+* [Coolify](https://github.com/coollabsio/coolify) ⭐ 67,354 | 🐛 47 | 🌐 PHP | 📅 2026-11-30
 
 ## Data and Analytics
 
 ### [Fivetran](https://www.fivetran.com)
 
-* [Airbyte](https://github.com/airbytehq/airbyte) ⭐ 22,460 | 🐛 2,824 | 🌐 Python | 📅 2026-11-26
-* [dlt](https://github.com/dlt-hub/dlt) ⭐ 6,155 | 🐛 513 | 🌐 Python | 📅 2026-11-29
-* [ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,056 | 🐛 30 | 🌐 Go | 📅 2026-11-29
-* [Meltano](https://github.com/meltano/meltano) ⭐ 2,687 | 🐛 173 | 🌐 Python | 📅 2026-11-29
-* [Bruin](https://github.com/bruin-data/bruin) ⭐ 1,821 | 🐛 71 | 🌐 Go | 📅 2026-11-27
+* [Airbyte](https://github.com/airbytehq/airbyte) ⭐ 22,463 | 🐛 2,834 | 🌐 Python | 📅 2026-11-30
+* [dlt](https://github.com/dlt-hub/dlt) ⭐ 6,160 | 🐛 509 | 🌐 Python | 📅 2026-11-30
+* [ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,055 | 🐛 31 | 🌐 Go | 📅 2026-11-29
+* [Meltano](https://github.com/meltano/meltano) ⭐ 2,688 | 🐛 174 | 🌐 Python | 📅 2026-11-30
+* [Bruin](https://github.com/bruin-data/bruin) ⭐ 1,821 | 🐛 72 | 🌐 Go | 📅 2026-11-30
 
 ### [Google Analytics](https://analytics.google.com)
 
-* [Umami](https://github.com/umami-software/umami) ⭐ 40,478 | 🐛 148 | 🌐 TypeScript | 📅 2026-11-29
-* [Plausible](https://github.com/plausible/analytics) ⭐ 29,971 | 🐛 53 | 🌐 Elixir | 📅 2026-11-27
-* [Matomo](https://github.com/matomo-org/matomo) ⭐ 22,073 | 🐛 2,387 | 🌐 PHP | 📅 2026-11-29
-* [Fathom Lite](https://github.com/usefathom/fathom) ⭐ 8,037 | 🐛 5 | 🌐 Go | 📅 2026-03-18
-* [Countly](https://github.com/Countly/countly-server) ⭐ 5,932 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-29
-* [Ackee](https://github.com/electerious/Ackee) ⭐ 4,736 | 🐛 22 | 🌐 JavaScript | 📅 2026-10-23
+* [Umami](https://github.com/umami-software/umami) ⭐ 40,494 | 🐛 151 | 🌐 TypeScript | 📅 2026-11-29
+* [Plausible](https://github.com/plausible/analytics) ⭐ 29,976 | 🐛 52 | 🌐 Elixir | 📅 2026-11-30
+* [Matomo](https://github.com/matomo-org/matomo) ⭐ 22,075 | 🐛 2,388 | 🌐 PHP | 📅 2026-11-30
+* [Fathom Lite](https://github.com/usefathom/fathom) ⭐ 8,036 | 🐛 5 | 🌐 Go | 📅 2026-03-18
+* [Countly](https://github.com/Countly/countly-server) ⭐ 5,931 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-30
+* [Ackee](https://github.com/electerious/Ackee) ⭐ 4,737 | 🐛 22 | 🌐 JavaScript | 📅 2026-10-23
 
 ### [Hotjar](https://hotjar.com) / [Mixpanel](https://mixpanel.com)
 
-* [PostHog](https://github.com/PostHog/posthog) ⭐ 41,233 | 🐛 4,248 | 🌐 Python | 📅 2026-11-29
+* [PostHog](https://github.com/PostHog/posthog) ⭐ 41,259 | 🐛 3,811 | 🌐 Python | 📅 2026-11-30
 
 ### [Segment](https://segment.com)
 
-* [RudderStack](https://github.com/rudderlabs/rudder-server) ⭐ 4,520 | 🐛 45 | 🌐 Go | 📅 2026-11-29
+* [RudderStack](https://github.com/rudderlabs/rudder-server) ⭐ 4,520 | 🐛 47 | 🌐 Go | 📅 2026-11-30
 
 ## Marketing and Sales
 
 ### [Apollo.io](https://www.apollo.io) / [Outreach](https://www.outreach.io)
 
-* [Warmbly](https://github.com/warmbly/warmbly) ⭐ 1,120 | 🐛 25 | 🌐 Go | 📅 2026-11-29
-* [OpenLeads](https://github.com/Samyrrrrrr990/openleads) ⭐ 80 | 🐛 1 | 🌐 Python | 📅 2026-11-28
+* [Warmbly](https://github.com/warmbly/warmbly) ⭐ 1,125 | 🐛 30 | 🌐 Go | 📅 2026-11-29
+* [OpenLeads](https://github.com/Samyrrrrrr990/openleads) ⭐ 82 | 🐛 1 | 🌐 Python | 📅 2026-11-29
 
 ### [Bitly](https://bitly.com)
 
-* [YOURLS](https://github.com/YOURLS/YOURLS) ⭐ 12,328 | 🐛 55 | 🌐 PHP | 📅 2026-11-29
+* [YOURLS](https://github.com/YOURLS/YOURLS) ⭐ 12,330 | 🐛 55 | 🌐 PHP | 📅 2026-11-29
 * [Shlink](https://github.com/shlinkio/shlink) ⭐ 5,452 | 🐛 17 | 🌐 PHP | 📅 2026-11-22
 
 ### [Buffer](https://buffer.com) / [Hootsuite](https://www.hootsuite.com)
 
-* [OpenPost](https://github.com/getopenpost/openpost) ⭐ 987 | 🐛 3 | 🌐 Go | 📅 2026-11-28
+* [OpenPost](https://github.com/getopenpost/openpost) ⭐ 1,006 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Canny](https://canny.io)
 
-* [Fider](https://github.com/getfider/fider) ⭐ 4,640 | 🐛 48 | 🌐 Go | 📅 2026-11-27
+* [Fider](https://github.com/getfider/fider) ⭐ 4,640 | 🐛 49 | 🌐 Go | 📅 2026-11-30
 
 ### [Common Room](https://www.commonroom.io) / [Pocus](https://www.pocus.com)
 
@@ -689,102 +689,102 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Linktree](https://linktr.ee)
 
-* [LinkStack](https://github.com/LinkStackOrg/LinkStack) ⭐ 3,970 | 🐛 61 | 🌐 PHP | 📅 2026-10-26
-* [LittleLink](https://github.com/sethcottle/littlelink) ⭐ 3,143 | 🐛 4 | 🌐 HTML | 📅 2026-07-29
+* [LinkStack](https://github.com/LinkStackOrg/LinkStack) ⭐ 3,971 | 🐛 61 | 🌐 PHP | 📅 2026-10-26
+* [LittleLink](https://github.com/sethcottle/littlelink) ⭐ 3,144 | 🐛 4 | 🌐 HTML | 📅 2026-07-29
 
 ### [Mailchimp](https://mailchimp.com)
 
-* [Listmonk](https://github.com/knadh/listmonk) ⭐ 24,509 | 🐛 59 | 🌐 Go | 📅 2026-11-29
+* [Listmonk](https://github.com/knadh/listmonk) ⭐ 24,522 | 🐛 60 | 🌐 Go | 📅 2026-11-30
 
 ### [SurveyMonkey](https://surveymonkey.com)
 
-* [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) ⭐ 3,808 | 🐛 76 | 🌐 JavaScript | 📅 2026-11-29
+* [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) ⭐ 3,809 | 🐛 73 | 🌐 JavaScript | 📅 2026-11-30
 
 ### [Typeform](https://typeform.com)
 
-* [Formbricks](https://github.com/formbricks/formbricks) ⭐ 13,319 | 🐛 142 | 🌐 TypeScript | 📅 2026-11-29
+* [Formbricks](https://github.com/formbricks/formbricks) ⭐ 13,325 | 🐛 144 | 🌐 TypeScript | 📅 2026-11-30
 
 ## Publishing and Social
 
 ### [Facebook](https://facebook.com)
 
-* [Mastodon](https://github.com/mastodon/mastodon) ⭐ 50,591 | 🐛 4,639 | 🌐 Ruby | 📅 2026-11-29
+* [Mastodon](https://github.com/mastodon/mastodon) ⭐ 50,606 | 🐛 4,637 | 🌐 Ruby | 📅 2026-11-30
 
 ### [Hacker News](https://news.ycombinator.com)
 
-* [Lemmy](https://github.com/LemmyNet/lemmy) ⭐ 14,693 | 🐛 131 | 🌐 Rust | 📅 2026-11-28
-* [Lobsters](https://github.com/lobsters/lobsters) ⭐ 4,863 | 🐛 222 | 🌐 Ruby | 📅 2026-11-27
+* [Lemmy](https://github.com/LemmyNet/lemmy) ⭐ 14,694 | 🐛 131 | 🌐 Rust | 📅 2026-11-30
+* [Lobsters](https://github.com/lobsters/lobsters) ⭐ 4,863 | 🐛 221 | 🌐 Ruby | 📅 2026-11-30
 * [Kiwi News](https://github.com/attestate/kiwistand) ⭐ 71 | 🐛 38 | 🌐 JavaScript | 📅 2026-11-28
 
 ### [Instagram](https://instagram.com)
 
-* [Pixelfed](https://github.com/pixelfed/pixelfed) ⭐ 7,156 | 🐛 116 | 🌐 PHP | 📅 2026-11-28
+* [Pixelfed](https://github.com/pixelfed/pixelfed) ⭐ 7,157 | 🐛 115 | 🌐 PHP | 📅 2026-11-30
 
 ### [Medium](https://medium.com) / [Substack](https://substack.com)
 
-* [Ghost](https://github.com/TryGhost/Ghost) ⭐ 55,950 | 🐛 281 | 🌐 TypeScript | 📅 2026-11-29
+* [Ghost](https://github.com/TryGhost/Ghost) ⭐ 55,962 | 🐛 305 | 🌐 TypeScript | 📅 2026-11-30
 * [WriteFreely](https://github.com/writefreely/writefreely) ⭐ 5,299 | 🐛 111 | 🌐 Go | 📅 2026-11-26
 
 ### [WordPress.com](https://wordpress.com) / [Wix](https://wix.com)
 
-* [Ghost](https://github.com/TryGhost/Ghost) ⭐ 55,950 | 🐛 281 | 🌐 TypeScript | 📅 2026-11-29
-* [WordPress](https://github.com/WordPress/WordPress) ⭐ 21,572 | 🐛 3 | 🌐 PHP | 📅 2026-11-28
+* [Ghost](https://github.com/TryGhost/Ghost) ⭐ 55,962 | 🐛 305 | 🌐 TypeScript | 📅 2026-11-30
+* [WordPress](https://github.com/WordPress/WordPress) ⭐ 21,573 | 🐛 3 | 🌐 PHP | 📅 2026-11-30
 
 ## Business
 
 ### [HireVue](https://www.hirevue.com)
 
-* [Aural](https://github.com/1146345502/aural-oss) ⭐ 232 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-17 - AI interview platform for voice, chat and video interviews.
+* [Aural](https://github.com/1146345502/aural-oss) ⭐ 236 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-17 - AI interview platform for voice, chat and video interviews.
 
 ### [Hubspot](https://www.hubspot.com)
 
-* [Twenty](https://github.com/twentyhq/twenty) ⭐ 61,645 | 🐛 130 | 🌐 TypeScript | 📅 2026-11-29
-* [Erxes](https://github.com/erxes/erxes) ⭐ 4,110 | 🐛 1,203 | 🌐 TypeScript | 📅 2026-11-29
-* [Customermates](https://github.com/customermates/customermates) ⭐ 223 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28
+* [Twenty](https://github.com/twentyhq/twenty) ⭐ 61,702 | 🐛 189 | 🌐 TypeScript | 📅 2026-11-30
+* [Erxes](https://github.com/erxes/erxes) ⭐ 4,110 | 🐛 1,199 | 🌐 TypeScript | 📅 2026-11-30
+* [Customermates](https://github.com/customermates/customermates) ⭐ 223 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Intercom](https://intercom.com)
 
-* [Chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 40,771 | 🐛 1,659 | 🌐 Ruby | 📅 2026-11-28
+* [Chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 40,828 | 🐛 1,675 | 🌐 Ruby | 📅 2026-11-30
 * [Chaskiq](https://github.com/chaskiq/chaskiq) ⭐ 3,583 | 🐛 83 | 🌐 TypeScript | 📅 2026-06-30
 
 ### [Pipedrive](https://www.pipedrive.com)
 
-* [Warpdrive](https://github.com/sneg55/warpdrive) ⭐ 885 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-28
+* [Warpdrive](https://github.com/sneg55/warpdrive) ⭐ 886 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [Salesforce](https://salesforce.com)
 
-* [Twenty](https://github.com/twentyhq/twenty) ⭐ 61,645 | 🐛 130 | 🌐 TypeScript | 📅 2026-11-29
-* [Odoo](https://github.com/odoo/odoo) ⭐ 56,191 | 🐛 11,331 | 🌐 Python | 📅 2026-11-29
-* [IDURAR ERP CRM](https://github.com/idurar/idurar-erp-crm) ⭐ 8,973 | 🐛 483 | 🌐 JavaScript | 📅 2026-11-29
-* [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ⭐ 5,890 | 🐛 1,361 | 🌐 PHP | 📅 2026-11-26
+* [Twenty](https://github.com/twentyhq/twenty) ⭐ 61,702 | 🐛 189 | 🌐 TypeScript | 📅 2026-11-30
+* [Odoo](https://github.com/odoo/odoo) ⭐ 56,219 | 🐛 11,363 | 🌐 Python | 📅 2026-11-30
+* [IDURAR ERP CRM](https://github.com/idurar/idurar-erp-crm) ⭐ 8,976 | 🐛 483 | 🌐 TypeScript | 📅 2026-11-30
+* [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ⭐ 5,891 | 🐛 1,362 | 🌐 PHP | 📅 2026-11-26
 * [Corteza](https://github.com/cortezaproject/corteza) ⭐ 2,193 | 🐛 25 | 🌐 Go | 📅 2026-11-19 - Formerly Crust CRM.
-* [Customermates](https://github.com/customermates/customermates) ⭐ 223 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28
+* [Customermates](https://github.com/customermates/customermates) ⭐ 223 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30
 
 ### [SAP](https://www.sap.com)
 
-* [Odoo](https://github.com/odoo/odoo) ⭐ 56,191 | 🐛 11,331 | 🌐 Python | 📅 2026-11-29
-* [ERPNext](https://github.com/frappe/erpnext) ⭐ 41,723 | 🐛 1,809 | 🌐 Python | 📅 2026-11-29
+* [Odoo](https://github.com/odoo/odoo) ⭐ 56,219 | 🐛 11,363 | 🌐 Python | 📅 2026-11-30
+* [ERPNext](https://github.com/frappe/erpnext) ⭐ 41,755 | 🐛 1,739 | 🌐 Python | 📅 2026-11-30
 
 ### [Shopify](https://shopify.com)
 
-* [Medusa](https://github.com/medusajs/medusa) ⭐ 37,497 | 🐛 126 | 🌐 TypeScript | 📅 2026-11-28
-* [Bagisto](https://github.com/bagisto/bagisto) ⭐ 28,431 | 🐛 28 | 🌐 PHP | 📅 2026-11-25
-* [Saleor](https://github.com/saleor/saleor) ⭐ 23,619 | 🐛 319 | 🌐 Python | 📅 2026-11-27
-* [WooCommerce](https://github.com/woocommerce/woocommerce) ⭐ 10,613 | 🐛 1,421 | 🌐 PHP | 📅 2026-11-29
-* [PrestaShop](https://github.com/PrestaShop/PrestaShop) ⭐ 9,272 | 🐛 2,411 | 🌐 PHP | 📅 2026-11-28
-* [Sylius](https://github.com/Sylius/Sylius) ⭐ 8,577 | 🐛 256 | 🌐 PHP | 📅 2026-11-29
+* [Medusa](https://github.com/medusajs/medusa) ⭐ 37,527 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-30
+* [Bagisto](https://github.com/bagisto/bagisto) ⭐ 28,437 | 🐛 29 | 🌐 PHP | 📅 2026-11-25
+* [Saleor](https://github.com/saleor/saleor) ⭐ 23,621 | 🐛 321 | 🌐 Python | 📅 2026-11-30
+* [WooCommerce](https://github.com/woocommerce/woocommerce) ⭐ 10,617 | 🐛 1,408 | 🌐 PHP | 📅 2026-11-30
+* [PrestaShop](https://github.com/PrestaShop/PrestaShop) ⭐ 9,273 | 🐛 2,406 | 🌐 PHP | 📅 2026-11-30
+* [Sylius](https://github.com/Sylius/Sylius) ⭐ 8,577 | 🐛 261 | 🌐 PHP | 📅 2026-11-30
 * [Shopaholic](https://github.com/oc-shopaholic/oc-shopaholic-plugin) ⭐ 420 | 🐛 97 | 🌐 PHP | 📅 2026-10-24
 
 ### [Square POS](https://squareup.com/us/en/point-of-sale) / [Clover](https://www.clover.com)
 
-* [Open Source POS](https://github.com/opensourcepos/opensourcepos) ⭐ 4,544 | 🐛 280 | 🌐 PHP | 📅 2026-11-29
+* [Open Source POS](https://github.com/opensourcepos/opensourcepos) ⭐ 4,540 | 🐛 287 | 🌐 PHP | 📅 2026-11-30
 
 ### [Zendesk](https://www.zendesk.com)
 
-* [UVDesk](https://github.com/uvdesk/community-skeleton) ⭐ 19,661 | 🐛 82 | 🌐 CSS | 📅 2026-10-07
-* [Zammad](https://github.com/zammad/zammad) ⭐ 6,158 | 🐛 492 | 🌐 Ruby | 📅 2026-11-27
-* [FreeScout](https://github.com/freescout-help-desk/freescout) ⭐ 4,681 | 🐛 10 | 🌐 PHP | 📅 2026-11-29
-* [osTicket](https://github.com/osTicket/osTicket) ⭐ 4,017 | 🐛 1,238 | 🌐 PHP | 📅 2026-11-29
+* [UVDesk](https://github.com/uvdesk/community-skeleton) ⭐ 19,665 | 🐛 82 | 🌐 CSS | 📅 2026-10-07
+* [Zammad](https://github.com/zammad/zammad) ⭐ 6,161 | 🐛 493 | 🌐 Ruby | 📅 2026-11-30
+* [FreeScout](https://github.com/freescout-help-desk/freescout) ⭐ 4,680 | 🐛 14 | 🌐 PHP | 📅 2026-11-30
+* [osTicket](https://github.com/osTicket/osTicket) ⭐ 4,019 | 🐛 1,238 | 🌐 PHP | 📅 2026-11-29
 * [Handesk](https://github.com/BadChoice/handesk) ⭐ 1,449 | 🐛 124 | 🌐 PHP | 📅 2025-08-12
 * [Faveo](https://github.com/faveosuite/faveo-helpdesk) ⭐ 1,256 | 🐛 130 | 🌐 PHP | 📅 2026-11-20
 * [Znuny](https://github.com/znuny/Znuny) ⭐ 616 | 🐛 137 | 🌐 Perl | 📅 2026-11-25 - Maintained fork of OTRS Community Edition.
@@ -793,7 +793,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Alexa](https://alexa.amazon.com) / [Google Home](https://home.google.com)
 
-* [Home Assistant](https://github.com/home-assistant/core) ⭐ 92,522 | 🐛 3,853 | 🌐 Python | 📅 2026-11-29
+* [Home Assistant](https://github.com/home-assistant/core) ⭐ 92,567 | 🐛 3,879 | 🌐 Python | 📅 2026-11-30
 
 ### [Flightradar24](https://www.flightradar24.com)
 
@@ -801,25 +801,25 @@ Curating the best open-source alternatives for famous apps.
 
 ### [MyFitnessPal](https://myfitnesspal.com)
 
-* [wger](https://github.com/wger-project/wger) ⭐ 7,336 | 🐛 232 | 🌐 Python | 📅 2026-11-27
+* [wger](https://github.com/wger-project/wger) ⭐ 7,344 | 🐛 232 | 🌐 Python | 📅 2026-11-27
 
 ### [Paprika](https://www.paprikaapp.com)
 
-* [Mealie](https://github.com/mealie-recipes/mealie) ⭐ 14,044 | 🐛 100 | 🌐 Python | 📅 2026-11-29
-* [Tandoor](https://github.com/TandoorRecipes/recipes) ⭐ 8,755 | 🐛 432 | 🌐 HTML | 📅 2026-11-28
+* [Mealie](https://github.com/mealie-recipes/mealie) ⭐ 14,056 | 🐛 102 | 🌐 Python | 📅 2026-11-30
+* [Tandoor](https://github.com/TandoorRecipes/recipes) ⭐ 8,755 | 🐛 433 | 🌐 HTML | 📅 2026-11-28
 
 ### [Ring](https://ring.com)
 
-* [Frigate](https://github.com/blakeblackshear/frigate) ⭐ 38,021 | 🐛 96 | 🌐 Python | 📅 2026-11-29 - NVR with local object detection for your own cameras.
+* [Frigate](https://github.com/blakeblackshear/frigate) ⭐ 38,071 | 🐛 88 | 🌐 Python | 📅 2026-11-30 - NVR with local object detection for your own cameras.
 
 ### [Splitwise](https://splitwise.com)
 
-* [Spliit](https://github.com/spliit-app/spliit) ⭐ 3,097 | 🐛 247 | 🌐 TypeScript | 📅 2026-11-26
+* [Spliit](https://github.com/spliit-app/spliit) ⭐ 3,099 | 🐛 247 | 🌐 TypeScript | 📅 2026-11-26
 
 ### [YNAB](https://ynab.com)
 
-* [Actual Budget](https://github.com/actualbudget/actual) ⭐ 30,535 | 🐛 183 | 🌐 TypeScript | 📅 2026-11-28
-* [Firefly III](https://github.com/firefly-iii/firefly-iii) ⭐ 25,368 | 🐛 150 | 🌐 PHP | 📅 2026-11-29
+* [Actual Budget](https://github.com/actualbudget/actual) ⭐ 30,562 | 🐛 185 | 🌐 TypeScript | 📅 2026-11-30
+* [Firefly III](https://github.com/firefly-iii/firefly-iii) ⭐ 25,377 | 🐛 151 | 🌐 PHP | 📅 2026-11-30
 
 ## Contributing
 
@@ -834,4 +834,4 @@ Pull requests are welcome. To keep the list useful:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
